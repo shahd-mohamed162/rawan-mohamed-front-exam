@@ -1,0 +1,4 @@
+body{font-family: "Indie Flower", cursive;}
+nav{background-color: rgba(137, 75, 0,0.8);}
+#bot{transition-duration: 0.1s;}
+#bot:hover{transform: scale(1.05,1.05);}
